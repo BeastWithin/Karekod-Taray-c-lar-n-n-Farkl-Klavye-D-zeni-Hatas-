@@ -1,3 +1,38 @@
+## Türkçe
+
+YHDAA **YHD-6200DW** 2D barkod / karekod okuyucu (USB adı `LWTEK Barcode Scanner`, USB kimliği `0581:0115`) Türkçe F klavyede karakterleri yanlış yazıyorsa çözüm burada.
+
+Windows klavye düzenini değiştirmeniz veya program kurmanız gerekmez. Cihaza tek bir ayar kodu okutmanız yeterlidir.
+
+### Sizin okuyucunuza uygun mu?
+
+- **Denendi:** Bir adet YHD-6200DW, USB bağlantısı, Windows 10, Türkçe klavye düzeni.
+- **Çalışabilir:** Kılavuzundaki ayar kodları `%%SpecCode..` ile başlayan diğer okuyucular. Kılavuzdaki bir kodu telefonunuzla okutarak kontrol edebilirsiniz.
+- **Kullanmayın:** Kılavuzunuzdaki kodlar farklıysa. Örneğin kablolu 6200D kılavuzu `^#SC^...` kodlarını kullanır.
+
+### Çözüm
+
+1. **Num Lock** tuşunu açın.
+2. Yukarıdaki [ayar kodunu](#the-fix) (`%%SpecCode46`) bir kez okutun.
+3. Not Defteri'ni açıp yukarıdaki test kodunu okutun ve sonucu altındaki metinle karşılaştırın.
+
+Okuyucu yanlışlıkla yandaki kodu okursa [scanner-setup.html](scanner-setup.html) dosyasını indirip açın. Her ekranda tek kod gösterir.
+
+### Neden oluyor?
+
+Okuyucu kendini USB klavye olarak tanıtır ve karakter yerine tuş konumu gönderir. Windows da bunları seçili klavye düzenine göre yorumlar.
+
+### Sınırlamalar
+
+- **Kodun içindeki Türkçe harfler çalışmaz.** Denemede `ğ ü ş ı ö ç` harfleri `¨¹` olarak çıktı. İngilizce harfler, rakamlar ve semboller doğru yazılır.
+- **Num Lock açık kalmalıdır.**
+- **Mac, Linux ve telefonlarda denenmedi.**
+- **Fabrika ayarlarına dönerseniz** ayar kodunu yeniden okutun.
+
+Resmî olmayan bir rehberdir, üreticiyle bağlantısı yoktur. Kullanım sorumluluğu size aittir.
+
+
+
 # Barcode scanner types wrong characters on non-US keyboard layouts: fix
 
 **[Türkçe açıklama aşağıda](#türkçe)**
@@ -76,35 +111,3 @@ This is an unofficial guide, not affiliated with the manufacturer. Use it at you
 
 ---
 
-## Türkçe
-
-YHDAA **YHD-6200DW** 2D barkod / karekod okuyucu (USB adı `LWTEK Barcode Scanner`, USB kimliği `0581:0115`) Türkçe klavyede `/ : ; - @ ? =` gibi karakterleri yanlış yazıyorsa çözüm burada.
-
-Windows klavye düzenini değiştirmeniz veya program kurmanız gerekmez. Tek bir ayar kodu okutmanız yeterlidir.
-
-### Sizin okuyucunuza uygun mu?
-
-- **Denendi:** Bir adet YHD-6200DW, USB bağlantısı, Windows 10, Türkçe klavye düzeni.
-- **Çalışabilir:** Kılavuzundaki ayar kodları `%%SpecCode..` ile başlayan diğer okuyucular. Kılavuzdaki bir kodu telefonunuzla okutarak kontrol edebilirsiniz.
-- **Kullanmayın:** Kılavuzunuzdaki kodlar farklıysa. Örneğin kablolu 6200D kılavuzu `^#SC^...` kodlarını kullanır.
-
-### Çözüm
-
-1. **Num Lock** tuşunu açın.
-2. Yukarıdaki [ayar kodunu](#the-fix) (`%%SpecCode46`) bir kez okutun.
-3. Not Defteri'ni açıp yukarıdaki test kodunu okutun ve sonucu altındaki metinle karşılaştırın.
-
-Okuyucu yanlışlıkla yandaki kodu okursa [scanner-setup.html](scanner-setup.html) dosyasını indirip açın. Her ekranda tek kod gösterir.
-
-### Neden oluyor?
-
-Okuyucu kendini USB klavye olarak tanıtır ve karakter yerine tuş konumu gönderir. Windows da bunları seçili klavye düzenine göre yorumlar. Kılavuzdaki "Other Languages" kodu bunu çözmek içindir, ancak görünüşe göre hatalı basılmıştır: İtalyanca ile aynı kodu (`%%SpecCode44`) içerir. Çalışan kod `%%SpecCode46`'dır.
-
-### Sınırlamalar
-
-- **Kodun içindeki Türkçe harfler çalışmaz.** Denemede `ğ ü ş ı ö ç` harfleri `¨¹` olarak çıktı. İngilizce harfler, rakamlar ve semboller doğru yazılır.
-- **Num Lock açık kalmalıdır.**
-- **Mac, Linux ve telefonlarda denenmedi.**
-- **Fabrika ayarlarına dönerseniz** ayar kodunu yeniden okutun.
-
-Resmî olmayan bir rehberdir, üreticiyle bağlantısı yoktur. Kullanım sorumluluğu size aittir.
